@@ -1,0 +1,221 @@
+{
+  "games": {
+    "fork": {
+      "name": "갈림길",
+      "players": 3,
+      "steps": 64,
+      "ms": 6788,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (16)",
+        "2. 테스터3 (8)",
+        "3. 테스터1 (7)"
+      ]
+    },
+    "limit13": {
+      "name": "한계 13",
+      "players": 2,
+      "steps": 26,
+      "ms": 3728,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (3)",
+        "2. 테스터2 (4)"
+      ]
+    },
+    "fogmarket": {
+      "name": "안개 주식시장",
+      "players": 2,
+      "steps": 55,
+      "ms": 5821,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (172)",
+        "2. 테스터1 (105)"
+      ]
+    },
+    "cylinder": {
+      "name": "실린더",
+      "players": 3,
+      "steps": 52,
+      "ms": 5631,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터3 (6)",
+        "2. 테스터1 (4)",
+        "3. 테스터2 (-1)"
+      ]
+    },
+    "gems": {
+      "name": "밀수 보석상",
+      "players": 3,
+      "steps": 26,
+      "ms": 3813,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (5)",
+        "1. 테스터3 (5)",
+        "3. 테스터1 (3)"
+      ]
+    },
+    "sealedbingo": {
+      "name": "밀봉 경매 빙고",
+      "players": 2,
+      "steps": 60,
+      "ms": 6134,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (0점 · 크레딧 0)",
+        "1. 테스터2 (0점 · 크레딧 0)"
+      ]
+    },
+    "fence": {
+      "name": "담장 영토",
+      "players": 2,
+      "steps": 44,
+      "ms": 5018,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (46칸 (최대 영역 46))",
+        "2. 테스터2 (3칸 (최대 영역 2))"
+      ]
+    },
+    "hiddenword": {
+      "name": "비밀 단어",
+      "players": 3,
+      "steps": 102,
+      "ms": 9269,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (9)",
+        "1. 테스터2 (9)",
+        "1. 테스터3 (9)"
+      ]
+    },
+    "eqblocks": {
+      "name": "수식 블록",
+      "players": 2,
+      "steps": 355,
+      "ms": 26547,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (-9)",
+        "2. 테스터1 (-10)"
+      ]
+    },
+    "limitdraw": {
+      "name": "한계 숫자",
+      "players": 3,
+      "steps": 8,
+      "ms": 2183,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (23)",
+        "2. 테스터2 (19)",
+        "3. 테스터3 (18)"
+      ]
+    },
+    "bidfive": {
+      "name": "입찰 오목",
+      "players": 2,
+      "steps": 138,
+      "ms": 12113,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (1)",
+        "2. 테스터1 (0)"
+      ]
+    },
+    "movecard": {
+      "name": "카드 행마",
+      "players": 2,
+      "steps": 185,
+      "ms": 14868,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (2)",
+        "2. 테스터1 (1)"
+      ]
+    },
+    "colorthreads": {
+      "name": "색실 잇기",
+      "players": 2,
+      "steps": 18,
+      "ms": 3148,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터2 (3)",
+        "2. 테스터1 (1)"
+      ]
+    },
+    "eqsignal": {
+      "name": "수식 신호",
+      "players": 2,
+      "steps": 126,
+      "ms": 10535,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (1)",
+        "2. 테스터2 (0)"
+      ]
+    },
+    "coinmemory": {
+      "name": "동전 기억",
+      "players": 3,
+      "steps": 22,
+      "ms": 3482,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터3 (0)",
+        "2. 테스터1 (0)",
+        "3. 테스터2 (0)"
+      ]
+    },
+    "greyjars": {
+      "name": "회색 통",
+      "players": 2,
+      "steps": 25,
+      "ms": 3651,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (4)",
+        "2. 테스터2 (3)"
+      ]
+    },
+    "magicsquare": {
+      "name": "마방진 레이스",
+      "players": 2,
+      "steps": 26,
+      "ms": 3728,
+      "ok": true,
+      "errors": [],
+      "ranking": [
+        "1. 테스터1 (미완성)",
+        "1. 테스터2 (미완성)"
+      ]
+    }
+  },
+  "errors": [],
+  "passed": 17,
+  "failed": 0,
+  "auth": {
+    "ok": true,
+    "errors": []
+  }
+}

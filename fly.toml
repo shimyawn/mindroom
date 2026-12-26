@@ -1,0 +1,18 @@
+# Fly.io 배포용: fly launch --copy-config 후 fly volumes create data --size 1
+app = "mindroom"
+primary_region = "nrt"
+[build]
+[env]
+  PORT = "3000"
+  DB_PATH = "/data/mindroom.db"
+  COOKIE_SECURE = "1"
+  TRUST_PROXY = "1"
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+[[mounts]]
+  source = "data"
+  destination = "/data"

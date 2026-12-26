@@ -1,0 +1,22 @@
+# Render.com 원클릭 배포용 (Blueprint). 디스크를 붙여 SQLite 파일을 유지합니다.
+services:
+  - type: web
+    name: mindroom
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: DB_PATH
+        value: /var/data/mindroom.db
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: TRUST_PROXY
+        value: "1"
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1

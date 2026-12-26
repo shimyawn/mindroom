@@ -1,0 +1,19 @@
+{
+  "name": "mindroom",
+  "version": "1.0.0",
+  "description": "마인드룸 — 코드 입력으로 모여서 즐기는 모바일 두뇌 보드게임 사이트 (멀티플레이)",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server/index.js",
+    "dev": "node --no-warnings=ExperimentalWarning --watch server/index.js",
+    "test": "node --no-warnings=ExperimentalWarning --test qa/engines.test.js",
+    "qa:e2e": "node --no-warnings=ExperimentalWarning qa/e2e.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}

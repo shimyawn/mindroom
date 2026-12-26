@@ -1,0 +1,12 @@
+services:
+  mindroom:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      - COOKIE_SECURE=0
+      - TRUST_PROXY=1
+    volumes:
+      - mindroom-data:/data
+    restart: unless-stopped
+volumes:
+  mindroom-data:
