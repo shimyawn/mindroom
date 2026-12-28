@@ -54,7 +54,7 @@ Node.js 22.13 이상이 필요합니다(내장 `node:sqlite` 사용, 별도 DB �
 ### 배포
 
 - **Docker**: `docker compose up -d` (SQLite 파일은 볼륨 `/data`에 보관)
-- **Render**: 저장소 연결 후 `render.yaml` Blueprint 적용(디스크 1GB 포함)
+- **Render**: [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shimyawn/mindroom) — `render.yaml` Blueprint(starter 플랜 + 디스크 1GB, SQLite 파일 유지). 무료 플랜은 디스크를 붙일 수 없어 재시작 시 계정·전적이 초기화됩니다.
 - **Fly.io**: `fly launch --copy-config` → `fly volumes create data --size 1` → `fly deploy`
 - 리버스 프록시(HTTPS) 뒤라면 `COOKIE_SECURE=1`, `TRUST_PROXY=1`
 
